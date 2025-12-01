@@ -1,0 +1,12 @@
+C:\Users\fc\Desktop\MVC full project\GymManagementSystem-MVC--master\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.deps.json
+C:\Users\fc\Desktop\MVC full project\GymManagementSystem-MVC--master\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.dll
+C:\Users\fc\Desktop\MVC full project\GymManagementSystem-MVC--master\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.pdb
+C:\Users\fc\Desktop\MVC full project\GymManagementSystem-MVC--master\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.csproj.AssemblyReference.cache
+C:\Users\fc\Desktop\MVC full project\GymManagementSystem-MVC--master\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fc\Desktop\MVC full project\GymManagementSystem-MVC--master\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfoInputs.cache
+C:\Users\fc\Desktop\MVC full project\GymManagementSystem-MVC--master\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfo.cs
+C:\Users\fc\Desktop\MVC full project\GymManagementSystem-MVC--master\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.csproj.CoreCompileInputs.cache
+C:\Users\fc\Desktop\MVC full project\GymManagementSystem-MVC--master\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.dll
+C:\Users\fc\Desktop\MVC full project\GymManagementSystem-MVC--master\GymManagementDAL\obj\Debug\net9.0\refint\GymManagementDAL.dll
+C:\Users\fc\Desktop\MVC full project\GymManagementSystem-MVC--master\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.pdb
+C:\Users\fc\Desktop\MVC full project\GymManagementSystem-MVC--master\GymManagementDAL\obj\Debug\net9.0\ref\GymManagementDAL.dll
